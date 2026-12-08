@@ -31,6 +31,6 @@ Zeng et al., "Freehand: The Bitter Lesson Comes to Agent Harnesses", arXiv:2612.
 
 ## 학습 도구
 - 이 저장소에서는 Claude Code 내장 Learning 출력 스타일(`/output-style`)로 만들면서 배운다. 설치가 없고 저장소에 아무것도 남지 않는다. 출력 토큰이 늘어난다.
-- 레슨, 퀴즈(agent-tutor)와 복습(spacedrep, FSRS)은 이 저장소 밖의 학습 폴더 하나(예: `~/workspaces/learn`)에서 한다. 이 저장소에 설치하면 지시가 늘고 학습 노트가 공개 저장소에 올라간다.
-- 학습 폴더에는 이 저장소, docs/spec.md, Ionic Vue, Capacitor, capgo NFC, ML Kit 공식 문서 URL을 자료로 준다. 복습 카드는 `tech-ionic` 같은 덱으로 나눈다.
+- 레슨, 이해 확인 퀴즈(agent-tutor)는 이 저장소 밖의 학습 폴더 하나(예: `~/workspaces/learn`)에서 한다. 이 저장소에 설치하면 지시가 늘고 학습 노트가 공개 저장소에 올라간다. 외울 것은 Anki 카드 파일(.apkg)로 한 번 만들어 AnkiDroid에서 복습한다. 복습에는 토큰을 쓰지 않는다.
+- 학습 폴더에는 이 저장소, docs/spec.md, Ionic Vue, Capacitor, capgo NFC, ML Kit 공식 문서 URL을 자료로 준다. 카드는 `tech-ionic` 같은 덱으로 나눈다.
 - agent-tutor에는 코드 실행, 채점 기능이 없다. 코딩과 기기 확인은 이 저장소가 맡는다.
