@@ -29,7 +29,8 @@ Zeng et al., "Freehand: The Bitter Lesson Comes to Agent Harnesses", arXiv:2612.
 - 비교: 완료 조건 통과까지 걸린 시간, 토큰 사용량(`/cost`), 사람이 끼어든 횟수, 완료 조건 밖에서 고친 파일 수.
 - 한 번으로는 단정할 수 없다. 차이가 크지 않으면 짧은 쪽을 쓴다.
 
-## 학습 도구 (agent-tutor)
-- 이 저장소에 설치하지 않는다. 설치하면 `.claude/skills`에 스킬 파일이 생겨 지시가 늘고, 학습 노트가 공개 저장소에 올라간다.
-- 별도 폴더(예: `~/workspaces/nfc-learn`)에 사람이 설치한다(`npx skills add Mohamed-El-Sharqawy/agent-tutor`). 이 저장소, docs/spec.md, Ionic Vue, Capacitor, capgo NFC, ML Kit 공식 문서 URL을 자료로 준다.
-- 역할은 개념 학습과 퀴즈다. 코딩과 기기 확인은 이 저장소가 맡는다. agent-tutor에는 코드 실행, 채점 기능이 없다.
+## 학습 도구
+- 이 저장소에서는 Claude Code 내장 Learning 출력 스타일(`/output-style`)로 만들면서 배운다. 설치가 없고 저장소에 아무것도 남지 않는다. 출력 토큰이 늘어난다.
+- 레슨, 퀴즈(agent-tutor)와 복습(spacedrep, FSRS)은 이 저장소 밖의 학습 폴더 하나(예: `~/workspaces/learn`)에서 한다. 이 저장소에 설치하면 지시가 늘고 학습 노트가 공개 저장소에 올라간다.
+- 학습 폴더에는 이 저장소, docs/spec.md, Ionic Vue, Capacitor, capgo NFC, ML Kit 공식 문서 URL을 자료로 준다. 복습 카드는 `tech-ionic` 같은 덱으로 나눈다.
+- agent-tutor에는 코드 실행, 채점 기능이 없다. 코딩과 기기 확인은 이 저장소가 맡는다.
